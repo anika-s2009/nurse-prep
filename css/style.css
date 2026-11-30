@@ -1,0 +1,124 @@
+/*---Base Styles---*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --navy: #17365d;
+    --blue: #2f80c9;
+    --light-blue: #eaf5fc;
+    --while: #ffffff;
+    --text-dark: #1f2937;
+    --border: #dbe7f0;
+}
+
+body {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    background-color: #f8fbfd;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+/* -- Navigation -- */
+
+.site-header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1200px;
+    min-height: 72px;
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    display: block;
+    padding: 10px 14px;
+
+    color: #475569;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.nav-links a:hover {
+    background-color: var(--light-blue);
+    color: var(--blue);
+}
+
+.nav-links a.active {
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+
+/* --- Main page area --- */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+
+/* --- Responsive navigation --- */
+
+@media (max-width: 850px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .nav-links {
+        width: 100%;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .nav-links a {
+        white-space: nowrap;
+    }
+}
