@@ -7,19 +7,49 @@
 }
 
 :root {
-    --navy: #17365d;
-    --blue: #2f80c9;
-    --light-blue: #eaf5fc;
-    --while: #ffffff;
-    --text-dark: #1f2937;
-    --border: #dbe7f0;
+    /* Brand colours */
+    --navy: #31566d;
+    --blue: #4a9fd3;
+    --blue-dark: #347fae;
+    --light-blue: #e7f4fa;
+
+    /* Page colours */
+    --background: #f3f8fa;
+    --surface: #ffffff;
+    --surface-soft: #edf7fb;
+
+    /* Text */
+    --text-dark: #263844;
+    --text-muted: #647783;
+
+    /* Borders and shadows */
+    --border: #d8e6ec;
+    --shadow: rgba(39, 73, 92, 0.08);
+
+    --white: #ffffff;
 }
 
 body {
-    font-family: Arial, Arial, Helvetica, sans-serif;
-    background-color: #f8fbfd;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #edf7fb;
+
+    background-image:
+    linear-gradient(
+        rgba(47, 128, 201, 0.055) 1px,
+        transparent 1px
+    ),
+    linear-gradient(
+        90deg,
+        rgba(47, 128, 201, 0.055) 1px,
+        transparent 1px
+    );
+
+    background-size: 44px 44px;
+
     color: var(--text-dark);
     line-height: 1.6;
+    min-height: 100vh;
 }
 
 a {
@@ -120,5 +150,328 @@ main {
 
     .nav-links a {
         white-space: nowrap;
+    }
+}
+
+/* ---------- Homepage ---------- */
+
+.hero {
+    min-height: 520px;
+    padding: 72px 64px;
+    margin-bottom: 96px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 64px;
+
+    background:
+        radial-gradient(
+            circle at 90% 20%,
+            rgba(74, 159, 211, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border: 1px solid var(--border);
+    border-radius: 24px;
+
+    box-shadow: 0 16px 40px rgba(40, 85, 110, 0.08);
+
+    overflow: hidden;
+}
+
+.hero-label,
+.section-label {
+    margin-bottom: 12px;
+
+    color: var(--blue);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 650px;
+    margin-bottom: 24px;
+
+    color: var(--navy);
+    font-size: clamp(2.6rem, 5vw, 4.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    max-width: 680px;
+    margin-bottom: 32px;
+
+    color: #526173;
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+
+/* ---------- Buttons ---------- */
+
+.button {
+    display: inline-block;
+    padding: 12px 20px;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+
+    border: 2px solid transparent;
+    border-radius: 10px;
+
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button-primary {
+    background-color: var(--blue);
+    color: var(--white);
+}
+
+.button-primary:hover {
+    background-color: var(--navy);
+}
+
+.button-secondary {
+    background-color: var(--white);
+    color: var(--navy);
+    border-color: var(--border);
+}
+
+.button-secondary:hover {
+    background-color: var(--light-blue);
+}
+
+
+/* ---------- Hero graphic ---------- */
+
+.hero-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.medical-icon {
+    width: 230px;
+    height: 230px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 20px 50px rgba(47, 128, 201, 0.25),
+        0 0 0 20px rgba(47, 128, 201, 0.08);
+}
+
+.medical-icon span {
+    color: var(--white);
+    font-size: 7rem;
+    line-height: 1;
+}
+
+
+/* ---------- Topic section ---------- */
+
+.topics-section {
+    margin-bottom: 96px;
+}
+
+.section-heading {
+    max-width: 680px;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.learning-cta h2 {
+    margin-bottom: 14px;
+
+    color: var(--navy);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+}
+
+.section-heading > p:last-child,
+.learning-cta p {
+    color: #64748b;
+    font-size: 1rem;
+}
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.topic-card {
+    min-height: 260px;
+    padding: 32px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 28px;
+
+    background-color: var(--white);
+    color: var(--text-dark);
+    text-decoration: none;
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.topic-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #a8cce5;
+
+    box-shadow: 0 14px 30px rgba(23, 54, 93, 0.09);
+}
+
+.topic-icon {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--light-blue);
+    color: var(--blue);
+
+    font-size: 0.9rem;
+    font-weight: 800;
+
+    border-radius: 12px;
+}
+
+.topic-card h3 {
+    margin-bottom: 10px;
+
+    color: var(--navy);
+    font-size: 1.25rem;
+}
+
+.topic-card p {
+    margin-bottom: 18px;
+    color: #64748b;
+}
+
+.card-link {
+    color: var(--blue);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+
+/* ---------- Homepage call to action ---------- */
+
+.learning-cta {
+    margin-bottom: 40px;
+    padding: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1fa,
+            #edf8fc
+        );
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    box-shadow: 0 12px 30px rgba(40, 85, 110, 0.07);
+}
+
+.learning-cta h2 {
+    color: var(--navy);
+}
+
+.learning-cta p {
+    max-width: 650px;
+    color: var(--text-muted);
+}
+
+.learning-cta .section-label {
+    color: var(--blue-dark);
+}
+
+.learning-cta .button {
+    flex-shrink: 0;
+}
+
+
+/* ---------- Homepage responsive layout ---------- */
+
+@media (max-width: 850px) {
+    .hero {
+        padding: 48px 28px;
+
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .hero-visual {
+        order: -1;
+    }
+
+    .medical-icon {
+        width: 140px;
+        height: 140px;
+    }
+
+    .medical-icon span {
+        font-size: 4.5rem;
+    }
+
+    .topic-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-cta {
+        padding: 36px 28px;
+
+        flex-direction: column;
+        align-items: flex-start;
     }
 }
