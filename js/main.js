@@ -12,8 +12,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (linkPage === currentPage) {
             link.classList.add("active");
+            link.setAttribute("aria-current", "page");
         } else {
             link.classList.remove("active");
+            link.removeAttribute("aria-current");
         }
     });
 });

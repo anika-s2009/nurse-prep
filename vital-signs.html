@@ -104,6 +104,212 @@
 
         </section>
 
+                <!-- Vital Signs Monitor Graphic -->
+        <section class="vitals-monitor">
+
+            <div class="vitals-monitor-header">
+                <div>
+                    <p class="vitals-monitor-label">
+                        Patient Monitor
+                    </p>
+
+                    <h2>
+                        Vital Signs at a Glance
+                    </h2>
+                </div>
+
+                <div class="monitor-status">
+                    <span class="monitor-status-dot"></span>
+                    Monitoring
+                </div>
+            </div>
+
+
+            <div class="vitals-monitor-grid">
+
+                <!-- Heart Rate -->
+                <article class="monitor-reading monitor-reading-main">
+
+                    <div class="monitor-reading-heading">
+                        <div>
+                            <span class="monitor-icon">
+                                ♥
+                            </span>
+
+                            <span>
+                                Heart Rate
+                            </span>
+                        </div>
+
+                        <span class="monitor-unit">
+                            bpm
+                        </span>
+                    </div>
+
+                    <div class="monitor-number">
+                        72
+                    </div>
+
+                    <svg
+                        class="heart-wave"
+                        viewBox="0 0 500 100"
+                        role="img"
+                        aria-label="Decorative heart rate waveform"
+                    >
+                        <polyline
+                            points="
+                                0,55
+                                60,55
+                                80,48
+                                100,55
+                                130,55
+                                150,15
+                                175,88
+                                205,35
+                                225,55
+                                285,55
+                                305,48
+                                325,55
+                                355,55
+                                375,15
+                                400,88
+                                430,35
+                                450,55
+                                500,55
+                            "
+                        />
+                    </svg>
+
+                    <p class="monitor-reference">
+                        General adult reference: 60–100 bpm
+                    </p>
+
+                </article>
+
+
+                <!-- Blood Pressure -->
+                <article class="monitor-reading">
+
+                    <div class="monitor-reading-heading">
+                        <span>
+                            Blood Pressure
+                        </span>
+
+                        <span class="monitor-unit">
+                            mmHg
+                        </span>
+                    </div>
+
+                    <div class="monitor-number monitor-number-small">
+                        118/76
+                    </div>
+
+                    <p class="monitor-reference">
+                        Systolic / Diastolic
+                    </p>
+
+                </article>
+
+
+                <!-- Respiratory Rate -->
+                <article class="monitor-reading">
+
+                    <div class="monitor-reading-heading">
+                        <span>
+                            Respiratory Rate
+                        </span>
+
+                        <span class="monitor-unit">
+                            breaths/min
+                        </span>
+                    </div>
+
+                    <div class="monitor-number">
+                        16
+                    </div>
+
+                    <div class="breathing-graphic" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <p class="monitor-reference">
+                        General adult reference: 12–20
+                    </p>
+
+                </article>
+
+
+                <!-- Temperature -->
+                <article class="monitor-reading">
+
+                    <div class="monitor-reading-heading">
+                        <span>
+                            Temperature
+                        </span>
+
+                        <span class="monitor-unit">
+                            °C
+                        </span>
+                    </div>
+
+                    <div class="monitor-number">
+                        37.0
+                    </div>
+
+                    <div class="temperature-graphic" aria-hidden="true">
+                        <div class="temperature-track">
+                            <div class="temperature-fill"></div>
+                        </div>
+                    </div>
+
+                    <p class="monitor-reference">
+                        Approximately 37°C
+                    </p>
+
+                </article>
+
+
+                <!-- Oxygen Saturation -->
+                <article class="monitor-reading">
+
+                    <div class="monitor-reading-heading">
+                        <span>
+                            Oxygen Saturation
+                        </span>
+
+                        <span class="monitor-unit">
+                            SpO₂
+                        </span>
+                    </div>
+
+                    <div class="oxygen-display">
+
+                        <div class="monitor-number">
+                            98
+                            <span>%</span>
+                        </div>
+
+                        <div class="oxygen-ring">
+                            <span>
+                                O₂
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <p class="monitor-reference">
+                        General adult reference: 96–100%
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
 
         <!-- Vital signs -->
         <section class="vitals-section">
