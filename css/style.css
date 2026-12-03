@@ -4362,3 +4362,676 @@ button:disabled {
     }
 
 }
+
+
+/* ---------- Labels ---------- */
+
+.medical-equipment-page .equipment-label {
+    margin-bottom: 10px;
+
+    color: var(--blue);
+
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+/* ---------- Hero ---------- */
+
+.medical-equipment-page .equipment-hero {
+    min-height: 420px;
+
+    margin-bottom: 80px;
+    padding: 64px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+
+    align-items: center;
+
+    gap: 60px;
+
+    background:
+        radial-gradient(
+            circle at 88% 20%,
+            rgba(74, 159, 211, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 16px 40px rgba(0, 0, 0, 0.16);
+
+    overflow: hidden;
+}
+
+
+.medical-equipment-page .equipment-hero h1 {
+    margin-bottom: 20px;
+
+    color: var(--navy);
+
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    line-height: 1.05;
+
+    letter-spacing: -0.04em;
+}
+
+
+.medical-equipment-page .equipment-hero-description {
+    max-width: 690px;
+
+    color: var(--text-muted);
+
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+.medical-equipment-page .equipment-hero-visual {
+    width: 190px;
+    height: 190px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 18px 45px rgba(25, 118, 185, 0.24),
+        0 0 0 20px rgba(25, 118, 185, 0.08);
+}
+
+
+.medical-equipment-page .equipment-hero-visual span {
+    color: var(--white);
+
+    font-size: 5.5rem;
+    font-weight: 300;
+
+    line-height: 1;
+}
+
+
+/* ---------- Introduction ---------- */
+
+.medical-equipment-page .equipment-introduction {
+    margin-bottom: 88px;
+
+    padding: 48px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1fa,
+            #edf8fc
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.11);
+}
+
+
+.medical-equipment-page .equipment-introduction > div {
+    max-width: 900px;
+}
+
+
+.medical-equipment-page .equipment-introduction h2 {
+    margin-bottom: 16px;
+
+    color: var(--navy);
+
+    font-size: clamp(2rem, 4vw, 2.7rem);
+}
+
+
+.medical-equipment-page
+.equipment-introduction
+p:not(.equipment-label) {
+    color: var(--text-dark);
+
+    line-height: 1.8;
+}
+
+
+.medical-equipment-page
+.equipment-introduction
+p:not(.equipment-label) + p {
+    margin-top: 14px;
+}
+
+
+/* ---------- Main section ---------- */
+
+.medical-equipment-page .equipment-section {
+    margin-bottom: 88px;
+}
+
+
+.medical-equipment-page .equipment-section-heading {
+    max-width: 760px;
+
+    margin-bottom: 36px;
+}
+
+
+.medical-equipment-page
+.equipment-section-heading
+.equipment-label {
+    color: var(--light-blue);
+}
+
+
+.medical-equipment-page .equipment-section-heading h2 {
+    margin-bottom: 12px;
+
+    color: var(--text-light);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+
+.medical-equipment-page
+.equipment-section-heading
+> p:last-child {
+    color: var(--ice-blue);
+
+    line-height: 1.7;
+}
+
+
+/* ---------- Equipment grid ---------- */
+
+.medical-equipment-page .equipment-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.medical-equipment-page .equipment-card {
+    position: relative;
+
+    min-height: 320px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.11);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.medical-equipment-page .equipment-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    top: -55px;
+    right: -50px;
+
+    background-color:
+        rgba(25, 118, 185, 0.06);
+
+    border-radius: 50%;
+}
+
+
+.medical-equipment-page .equipment-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--light-blue);
+
+    box-shadow:
+        0 16px 34px rgba(0, 0, 0, 0.17);
+}
+
+
+.medical-equipment-page .equipment-card-top {
+    margin-bottom: 22px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+.medical-equipment-page .equipment-number {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--ice-blue);
+
+    color: var(--blue);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    border-radius: 12px;
+}
+
+
+.medical-equipment-page .equipment-category {
+    padding: 7px 10px;
+
+    background-color: var(--surface-soft);
+
+    color: var(--blue);
+
+    font-size: 0.72rem;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    border-radius: 8px;
+}
+
+
+.medical-equipment-page .equipment-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--navy);
+
+    font-size: 1.2rem;
+}
+
+
+.medical-equipment-page .equipment-card > p {
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+.medical-equipment-page .equipment-card > p + p {
+    margin-top: 12px;
+}
+
+
+/* ---------- Equipment use ---------- */
+
+.medical-equipment-page .equipment-use {
+    margin-top: auto;
+    padding-top: 22px;
+}
+
+
+.medical-equipment-page .equipment-use span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: var(--blue);
+
+    font-size: 0.72rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+}
+
+
+.medical-equipment-page .equipment-use strong {
+    display: block;
+
+    padding: 14px;
+
+    background-color: var(--surface-soft);
+
+    color: var(--navy);
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+    border-radius: 10px;
+}
+
+
+/* ---------- PPE tags ---------- */
+
+.medical-equipment-page .equipment-tags {
+    margin-top: auto;
+    padding-top: 22px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+
+.medical-equipment-page .equipment-tags span {
+    padding: 7px 10px;
+
+    background-color: var(--surface-soft);
+
+    color: var(--blue);
+
+    font-size: 0.78rem;
+    font-weight: 700;
+
+    border-radius: 8px;
+}
+
+
+/* ---------- Category section ---------- */
+
+.medical-equipment-page .equipment-category-section {
+    margin-bottom: 88px;
+}
+
+
+.medical-equipment-page .equipment-category-heading {
+    max-width: 760px;
+
+    margin-bottom: 32px;
+}
+
+
+.medical-equipment-page
+.equipment-category-heading
+.equipment-label {
+    color: var(--light-blue);
+}
+
+
+.medical-equipment-page .equipment-category-heading h2 {
+    color: var(--text-light);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+
+.medical-equipment-page .equipment-category-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 14px;
+}
+
+
+.medical-equipment-page
+.equipment-category-grid article {
+    min-height: 220px;
+
+    padding: 24px 20px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+
+.medical-equipment-page
+.equipment-category-grid article > span {
+    display: block;
+
+    margin-bottom: 18px;
+
+    color: var(--blue);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+
+.medical-equipment-page
+.equipment-category-grid h3 {
+    margin-bottom: 9px;
+
+    color: var(--navy);
+
+    font-size: 1.05rem;
+}
+
+
+.medical-equipment-page
+.equipment-category-grid p {
+    color: var(--text-muted);
+
+    font-size: 0.91rem;
+    line-height: 1.6;
+}
+
+
+/* ---------- Importance ---------- */
+
+.medical-equipment-page .equipment-importance {
+    margin-bottom: 88px;
+
+    padding: 48px;
+
+    display: grid;
+
+    grid-template-columns: auto 1fr;
+
+    align-items: center;
+
+    gap: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1fa,
+            #edf8fc
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.11);
+}
+
+
+.medical-equipment-page .equipment-importance-icon {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    color: var(--white);
+
+    font-size: 2.4rem;
+    font-weight: 700;
+
+    border-radius: 50%;
+}
+
+
+.medical-equipment-page .equipment-importance h2 {
+    margin-bottom: 13px;
+
+    color: var(--navy);
+
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+
+.medical-equipment-page
+.equipment-importance
+p:not(.equipment-label) {
+    max-width: 850px;
+
+    color: var(--text-dark);
+
+    line-height: 1.75;
+}
+
+
+.medical-equipment-page
+.equipment-importance
+p:not(.equipment-label) + p {
+    margin-top: 12px;
+}
+
+
+/* ---------- Quiz ---------- */
+
+.medical-equipment-page .equipment-quiz-preview {
+    margin-bottom: 70px;
+
+    padding: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 36px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+.medical-equipment-page .equipment-quiz-preview h2 {
+    margin-bottom: 10px;
+
+    color: var(--navy);
+}
+
+
+.medical-equipment-page
+.equipment-quiz-preview
+p:not(.equipment-label) {
+    max-width: 650px;
+
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+.medical-equipment-page
+.equipment-quiz-preview
+button:disabled {
+    cursor: default;
+
+    opacity: 0.65;
+}
+
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1050px) {
+
+    .medical-equipment-page .equipment-category-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .medical-equipment-page .equipment-hero {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 52px 36px;
+    }
+
+
+    .medical-equipment-page .equipment-hero-visual {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .medical-equipment-page .equipment-grid,
+    .medical-equipment-page .equipment-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .medical-equipment-page .equipment-importance {
+        grid-template-columns: 1fr;
+
+        padding: 34px 26px;
+    }
+
+
+    .medical-equipment-page .equipment-introduction {
+        padding: 34px 26px;
+    }
+
+
+    .medical-equipment-page .equipment-quiz-preview {
+        padding: 34px 26px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
