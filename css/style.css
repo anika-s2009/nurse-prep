@@ -7755,3 +7755,7 @@ button:disabled {
     }
 
 }
+
+.learning-cta .section-label {
+    color: var(--navy);
+}
