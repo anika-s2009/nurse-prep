@@ -3587,3 +3587,778 @@ button:disabled {
     }
 
 }
+
+
+/* ---------- Labels ---------- */
+
+.patient-safety-page .safety-label {
+    margin-bottom: 10px;
+
+    color: var(--blue);
+
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+/* ---------- Hero ---------- */
+
+.patient-safety-page .safety-hero {
+    min-height: 420px;
+
+    margin-bottom: 80px;
+    padding: 64px;
+
+    display: grid;
+
+    grid-template-columns: 1.3fr 0.7fr;
+
+    align-items: center;
+
+    gap: 60px;
+
+    background:
+        radial-gradient(
+            circle at 88% 20%,
+            rgba(74, 159, 211, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 16px 40px rgba(0, 0, 0, 0.16);
+
+    overflow: hidden;
+}
+
+
+.patient-safety-page .safety-hero h1 {
+    margin-bottom: 20px;
+
+    color: var(--navy);
+
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    line-height: 1.05;
+
+    letter-spacing: -0.04em;
+}
+
+
+.patient-safety-page .safety-hero-description {
+    max-width: 690px;
+
+    color: var(--text-muted);
+
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+.patient-safety-page .safety-hero-visual {
+    width: 190px;
+    height: 190px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 18px 45px rgba(25, 118, 185, 0.24),
+        0 0 0 20px rgba(25, 118, 185, 0.08);
+}
+
+
+.patient-safety-page .safety-hero-visual span {
+    color: var(--white);
+
+    font-size: 5.5rem;
+    font-weight: 300;
+}
+
+
+/* ---------- Introduction ---------- */
+
+.patient-safety-page .safety-introduction {
+    margin-bottom: 88px;
+
+    padding: 48px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1fa,
+            #edf8fc
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.11);
+}
+
+
+.patient-safety-page .safety-introduction > div {
+    max-width: 900px;
+}
+
+
+.patient-safety-page .safety-introduction h2 {
+    margin-bottom: 16px;
+
+    color: var(--navy);
+
+    font-size: clamp(2rem, 4vw, 2.7rem);
+}
+
+
+.patient-safety-page
+.safety-introduction
+p:not(.safety-label) {
+    color: var(--text-dark);
+
+    line-height: 1.8;
+}
+
+
+.patient-safety-page
+.safety-introduction
+p:not(.safety-label) + p {
+    margin-top: 14px;
+}
+
+
+/* ---------- Section heading ---------- */
+
+.patient-safety-page .safety-section {
+    margin-bottom: 88px;
+}
+
+
+.patient-safety-page .safety-section-heading {
+    max-width: 760px;
+
+    margin-bottom: 36px;
+}
+
+
+.patient-safety-page
+.safety-section-heading
+.safety-label {
+    color: var(--light-blue);
+}
+
+
+.patient-safety-page .safety-section-heading h2 {
+    margin-bottom: 12px;
+
+    color: var(--text-light);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+
+.patient-safety-page
+.safety-section-heading
+> p:last-child {
+    color: var(--ice-blue);
+
+    line-height: 1.7;
+}
+
+
+/* ---------- Main safety cards ---------- */
+
+.patient-safety-page .safety-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.patient-safety-page .safety-card {
+    position: relative;
+
+    min-height: 300px;
+
+    padding: 30px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 26px rgba(0, 0, 0, 0.11);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.patient-safety-page .safety-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    top: -55px;
+    right: -50px;
+
+    background-color:
+        rgba(25, 118, 185, 0.06);
+
+    border-radius: 50%;
+}
+
+
+.patient-safety-page .safety-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--light-blue);
+
+    box-shadow:
+        0 16px 34px rgba(0, 0, 0, 0.17);
+}
+
+
+.patient-safety-page .safety-number {
+    width: 44px;
+    height: 44px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--ice-blue);
+
+    color: var(--blue);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    border-radius: 12px;
+}
+
+
+.patient-safety-page .safety-card h3 {
+    margin-bottom: 12px;
+
+    color: var(--navy);
+
+    font-size: 1.2rem;
+}
+
+
+.patient-safety-page .safety-card p {
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+.patient-safety-page .safety-card p + p {
+    margin-top: 12px;
+}
+
+
+/* ---------- Mini lists ---------- */
+
+.patient-safety-page .safety-mini-list,
+.patient-safety-page .ppe-tags {
+    margin-top: 20px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+
+.patient-safety-page .safety-mini-list span,
+.patient-safety-page .ppe-tags span {
+    padding: 7px 10px;
+
+    background-color: var(--surface-soft);
+
+    color: var(--blue);
+
+    font-size: 0.78rem;
+    font-weight: 700;
+
+    border-radius: 8px;
+}
+
+
+/* ---------- Identifier example ---------- */
+
+.patient-safety-page .identifier-example {
+    margin-top: 20px;
+    padding: 16px;
+
+    background-color: var(--surface-soft);
+
+    border-radius: 12px;
+}
+
+
+.patient-safety-page .identifier-example span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: var(--blue);
+
+    font-size: 0.72rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+}
+
+
+.patient-safety-page .identifier-example strong {
+    color: var(--navy);
+
+    font-size: 1rem;
+}
+
+
+/* ---------- Infection section ---------- */
+
+.patient-safety-page .infection-section {
+    margin-bottom: 88px;
+}
+
+
+.patient-safety-page .infection-heading {
+    max-width: 760px;
+
+    margin-bottom: 32px;
+}
+
+
+.patient-safety-page
+.infection-heading
+.safety-label {
+    color: var(--light-blue);
+}
+
+
+.patient-safety-page .infection-heading h2 {
+    margin-bottom: 12px;
+
+    color: var(--text-light);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+
+.patient-safety-page
+.infection-heading
+> p:last-child {
+    color: var(--ice-blue);
+
+    line-height: 1.7;
+}
+
+
+.patient-safety-page .infection-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 14px;
+}
+
+
+.patient-safety-page .infection-card {
+    min-height: 200px;
+
+    padding: 24px 20px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.09);
+}
+
+
+.patient-safety-page .infection-card span {
+    display: block;
+
+    margin-bottom: 18px;
+
+    color: var(--blue);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+
+.patient-safety-page .infection-card h3 {
+    margin-bottom: 9px;
+
+    color: var(--navy);
+
+    font-size: 1.05rem;
+}
+
+
+.patient-safety-page .infection-card p {
+    color: var(--text-muted);
+
+    font-size: 0.91rem;
+    line-height: 1.6;
+}
+
+
+/* ---------- Privacy ---------- */
+
+.patient-safety-page .privacy-section {
+    margin-bottom: 88px;
+
+    padding: 48px;
+
+    display: grid;
+
+    grid-template-columns: auto 1fr;
+
+    gap: 30px;
+
+    align-items: start;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1fa,
+            #edf8fc
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.11);
+}
+
+
+.patient-safety-page .privacy-icon {
+    width: 90px;
+    height: 90px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    color: var(--white);
+
+    font-size: 2.4rem;
+    font-weight: 700;
+
+    border-radius: 50%;
+}
+
+
+.patient-safety-page .privacy-section h2 {
+    margin-bottom: 13px;
+
+    color: var(--navy);
+
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+
+.patient-safety-page
+.privacy-section
+> div > p:not(.safety-label) {
+    color: var(--text-dark);
+
+    line-height: 1.7;
+}
+
+
+.patient-safety-page .privacy-list {
+    margin-top: 24px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+}
+
+
+.patient-safety-page .privacy-list div {
+    padding: 16px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    background-color:
+        rgba(255, 255, 255, 0.62);
+
+    border-radius: 12px;
+}
+
+
+.patient-safety-page .privacy-list span {
+    color: var(--blue);
+
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+
+.patient-safety-page .privacy-list p {
+    color: var(--text-dark);
+
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+
+/* ---------- Everyday safety ---------- */
+
+.patient-safety-page .everyday-safety-section {
+    margin-bottom: 88px;
+}
+
+
+.patient-safety-page .everyday-safety-heading {
+    max-width: 760px;
+
+    margin-bottom: 32px;
+}
+
+
+.patient-safety-page
+.everyday-safety-heading
+.safety-label {
+    color: var(--light-blue);
+}
+
+
+.patient-safety-page .everyday-safety-heading h2 {
+    margin-bottom: 12px;
+
+    color: var(--text-light);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+
+.patient-safety-page
+.everyday-safety-heading
+> p:last-child {
+    color: var(--ice-blue);
+
+    line-height: 1.7;
+}
+
+
+.patient-safety-page .everyday-safety-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+}
+
+
+.patient-safety-page .everyday-safety-grid article {
+    padding: 24px;
+
+    display: flex;
+
+    gap: 15px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 15px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+.patient-safety-page
+.everyday-safety-grid
+article span {
+    color: var(--blue);
+
+    font-size: 0.76rem;
+    font-weight: 800;
+}
+
+
+.patient-safety-page
+.everyday-safety-grid
+article p {
+    color: var(--text-dark);
+
+    font-size: 0.92rem;
+    line-height: 1.6;
+}
+
+
+/* ---------- Quiz ---------- */
+
+.patient-safety-page .safety-quiz-preview {
+    margin-bottom: 70px;
+
+    padding: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 36px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+.patient-safety-page .safety-quiz-preview h2 {
+    margin-bottom: 10px;
+
+    color: var(--navy);
+}
+
+
+.patient-safety-page
+.safety-quiz-preview
+p:not(.safety-label) {
+    max-width: 650px;
+
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+.patient-safety-page
+.safety-quiz-preview
+button:disabled {
+    cursor: default;
+
+    opacity: 0.65;
+}
+
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1050px) {
+
+    .patient-safety-page .infection-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .patient-safety-page .everyday-safety-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .patient-safety-page .safety-hero {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 52px 36px;
+    }
+
+
+    .patient-safety-page .safety-hero-visual {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .patient-safety-page .safety-grid,
+    .patient-safety-page .infection-grid,
+    .patient-safety-page .everyday-safety-grid,
+    .patient-safety-page .privacy-list {
+        grid-template-columns: 1fr;
+    }
+
+
+    .patient-safety-page .privacy-section {
+        grid-template-columns: 1fr;
+
+        padding: 34px 26px;
+    }
+
+
+    .patient-safety-page .safety-introduction {
+        padding: 34px 26px;
+    }
+
+
+    .patient-safety-page .safety-quiz-preview {
+        padding: 34px 26px;
+
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
