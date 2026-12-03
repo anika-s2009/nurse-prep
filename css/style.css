@@ -5846,3 +5846,303 @@ button:disabled {
     }
 
 }
+
+.quiz-container {
+    margin-bottom: 70px;
+    padding: 44px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    color: var(--text-dark);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ---------- Quiz header ---------- */
+
+.quiz-header {
+    margin-bottom: 30px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 24px;
+}
+
+
+.quiz-label {
+    margin-bottom: 6px;
+
+    color: var(--blue);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+.quiz-progress {
+    color: var(--text-muted);
+
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+
+.quiz-score {
+    padding: 8px 12px;
+
+    flex-shrink: 0;
+
+    background-color: var(--ice-blue);
+
+    color: var(--blue);
+
+    font-size: 0.85rem;
+    font-weight: 800;
+
+    border-radius: 10px;
+}
+
+
+/* ---------- Question ---------- */
+
+.quiz-question {
+    max-width: 850px;
+
+    margin-bottom: 28px;
+
+    color: var(--navy);
+
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.35;
+}
+
+
+/* ---------- Answer options ---------- */
+
+.quiz-options {
+    display: grid;
+
+    gap: 12px;
+}
+
+
+.quiz-option {
+    width: 100%;
+
+    padding: 16px 18px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    background-color: var(--white);
+
+    color: var(--text-dark);
+
+    font: inherit;
+    text-align: left;
+
+    border: 1px solid var(--border-dark);
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.15s ease,
+        border-color 0.15s ease,
+        background-color 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+
+.quiz-option:hover:not(:disabled) {
+    transform: translateY(-2px);
+
+    border-color: var(--light-blue);
+
+    box-shadow:
+        0 7px 16px rgba(0, 0, 0, 0.08);
+}
+
+
+.quiz-option:disabled {
+    cursor: default;
+}
+
+
+.quiz-option-letter {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background-color: var(--ice-blue);
+
+    color: var(--blue);
+
+    font-size: 0.82rem;
+    font-weight: 800;
+
+    border-radius: 9px;
+}
+
+
+/* ---------- Correct / incorrect ---------- */
+
+.quiz-option.correct {
+    background-color: #e9f8ef;
+
+    border-color: #72b98b;
+}
+
+
+.quiz-option.correct .quiz-option-letter {
+    background-color: #d0efdb;
+
+    color: #24663b;
+}
+
+
+.quiz-option.incorrect {
+    background-color: #fff0f0;
+
+    border-color: #d98d8d;
+}
+
+
+.quiz-option.incorrect .quiz-option-letter {
+    background-color: #f7d9d9;
+
+    color: #9a3636;
+}
+
+
+/* ---------- Feedback ---------- */
+
+.quiz-feedback {
+    margin-top: 22px;
+}
+
+
+.quiz-feedback p {
+    padding: 16px 18px;
+
+    line-height: 1.65;
+
+    border-radius: 12px;
+}
+
+
+.feedback-correct {
+    background-color: #e9f8ef;
+
+    color: #245f37;
+
+    border: 1px solid #b8dfc5;
+}
+
+
+.feedback-incorrect {
+    background-color: #fff1f1;
+
+    color: #873636;
+
+    border: 1px solid #e4baba;
+}
+
+
+/* ---------- Quiz controls ---------- */
+
+.quiz-actions {
+    margin-top: 24px;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+/* ---------- Final results ---------- */
+
+.quiz-results {
+    text-align: center;
+}
+
+
+.quiz-results h2 {
+    margin-bottom: 14px;
+
+    color: var(--navy);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+
+.quiz-result-message {
+    max-width: 620px;
+
+    margin:
+        0 auto
+        28px;
+
+    color: var(--text-muted);
+
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+
+/* ---------- Quiz responsive ---------- */
+
+@media (max-width: 700px) {
+
+    .quiz-container {
+        padding: 30px 22px;
+    }
+
+
+    .quiz-header {
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    .quiz-option {
+        align-items: flex-start;
+
+        padding: 14px;
+    }
+
+
+    .quiz-actions {
+        justify-content: stretch;
+    }
+
+
+    .quiz-actions .button,
+    .quiz-retry {
+        width: 100%;
+
+        text-align: center;
+    }
+}
