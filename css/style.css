@@ -1530,3 +1530,592 @@ button:disabled {
     }
 
 }
+
+/* ---------- Labels ---------- */
+
+.specialties-page .specialties-label {
+    margin-bottom: 10px;
+
+    color: var(--blue);
+
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+/* ---------- Hero ---------- */
+
+.specialties-page .specialties-hero {
+    min-height: 420px;
+
+    margin-bottom: 80px;
+    padding: 64px;
+
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+
+    align-items: center;
+
+    gap: 60px;
+
+    background:
+        radial-gradient(
+            circle at 88% 20%,
+            rgba(74, 159, 211, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 16px 40px rgba(0, 0, 0, 0.16);
+
+    overflow: hidden;
+}
+
+
+.specialties-page .specialties-hero h1 {
+    max-width: 720px;
+
+    margin-bottom: 20px;
+
+    color: var(--navy);
+
+    font-size: clamp(2.6rem, 5vw, 4.2rem);
+    line-height: 1.05;
+
+    letter-spacing: -0.04em;
+}
+
+
+.specialties-page .specialties-hero-description {
+    max-width: 680px;
+
+    color: var(--text-muted);
+
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+
+.specialties-page .specialties-hero-visual {
+    width: 190px;
+    height: 190px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 18px 45px rgba(25, 118, 185, 0.24),
+        0 0 0 20px rgba(25, 118, 185, 0.08);
+}
+
+
+.specialties-page .specialties-hero-visual span {
+    color: var(--white);
+
+    font-size: 5rem;
+    font-weight: 300;
+
+    line-height: 1;
+}
+
+
+/* ---------- Main sections ---------- */
+
+.specialties-page .specialties-section {
+    margin-bottom: 88px;
+}
+
+
+.specialties-page .specialties-section-heading {
+    max-width: 760px;
+
+    margin-bottom: 36px;
+}
+
+
+.specialties-page
+.specialties-section-heading
+.specialties-label {
+    color: var(--light-blue);
+}
+
+
+.specialties-page .specialties-section-heading h2 {
+    margin-bottom: 12px;
+
+    color: var(--text-light);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+}
+
+
+.specialties-page
+.specialties-section-heading
+> p:last-child {
+    color: var(--ice-blue);
+
+    line-height: 1.7;
+}
+
+
+/* ---------- Designation cards ---------- */
+
+.specialties-page .designation-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.specialties-page .designation-card {
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.11);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.specialties-page .designation-card:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--light-blue);
+
+    box-shadow:
+        0 17px 36px rgba(0, 0, 0, 0.17);
+}
+
+
+.specialties-page .designation-top {
+    margin-bottom: 24px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.specialties-page .designation-abbreviation {
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue);
+
+    color: var(--white);
+
+    font-size: 0.95rem;
+    font-weight: 800;
+
+    border-radius: 15px;
+}
+
+
+.specialties-page .designation-number {
+    color: var(--blue);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+
+.specialties-page .designation-card h3 {
+    margin-bottom: 14px;
+
+    color: var(--navy);
+
+    font-size: 1.3rem;
+}
+
+
+.specialties-page .designation-card > p {
+    margin-bottom: 14px;
+
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+.specialties-page .education-box {
+    margin-top: auto;
+    padding-top: 22px;
+}
+
+
+.specialties-page .education-box span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--blue);
+
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+.specialties-page .education-box p {
+    padding: 16px;
+
+    background-color: var(--surface-soft);
+
+    color: var(--text-dark);
+
+    font-size: 0.9rem;
+    line-height: 1.6;
+
+    border-radius: 12px;
+}
+
+
+/* ---------- Specialty introduction ---------- */
+
+.specialties-page .specialty-introduction {
+    margin-bottom: 88px;
+    padding: 48px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1fa,
+            #edf8fc
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.11);
+}
+
+
+.specialties-page .specialty-introduction > div {
+    max-width: 900px;
+}
+
+
+.specialties-page .specialty-introduction h2 {
+    margin-bottom: 16px;
+
+    color: var(--navy);
+
+    font-size: clamp(2rem, 4vw, 2.7rem);
+}
+
+
+.specialties-page .specialty-introduction p:not(.specialties-label) {
+    color: var(--text-dark);
+
+    line-height: 1.8;
+}
+
+
+.specialties-page
+.specialty-introduction
+p:not(.specialties-label) + p {
+    margin-top: 14px;
+}
+
+
+/* ---------- Nursing specialty grid ---------- */
+
+.specialties-page .nursing-specialty-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.specialties-page .nursing-specialty-card {
+    position: relative;
+
+    min-height: 240px;
+
+    padding: 30px;
+
+    background-color: var(--white);
+
+    border: 1px solid var(--border-dark);
+    border-radius: 18px;
+
+    box-shadow:
+        0 9px 24px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.specialties-page .nursing-specialty-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    top: -55px;
+    right: -50px;
+
+    background-color:
+        rgba(25, 118, 185, 0.06);
+
+    border-radius: 50%;
+}
+
+
+.specialties-page .nursing-specialty-card:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--light-blue);
+
+    box-shadow:
+        0 15px 32px rgba(0, 0, 0, 0.16);
+}
+
+
+.specialties-page .specialty-number {
+    width: 42px;
+    height: 42px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--ice-blue);
+
+    color: var(--blue);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+
+    border-radius: 11px;
+}
+
+
+.specialties-page .nursing-specialty-card h3 {
+    margin-bottom: 10px;
+
+    color: var(--navy);
+
+    font-size: 1.2rem;
+}
+
+
+.specialties-page .nursing-specialty-card p {
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+/* ---------- Quiz preview ---------- */
+
+.specialties-page .specialties-quiz-preview {
+    margin-bottom: 70px;
+    padding: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 36px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #eaf6fb
+        );
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+.specialties-page .specialties-quiz-preview h2 {
+    margin-bottom: 10px;
+
+    color: var(--navy);
+}
+
+
+.specialties-page
+.specialties-quiz-preview
+p:not(.specialties-label) {
+    max-width: 650px;
+
+    color: var(--text-muted);
+
+    line-height: 1.7;
+}
+
+
+.specialties-page
+.specialties-quiz-preview
+button:disabled {
+    cursor: default;
+
+    opacity: 0.65;
+}
+
+
+/* ---------- Sources ---------- */
+
+.specialties-page .specialties-sources {
+    margin-bottom: 40px;
+
+    padding-top: 30px;
+
+    border-top:
+        1px solid rgba(127, 199, 239, 0.18);
+}
+
+
+.specialties-page .specialties-sources h2 {
+    margin-bottom: 18px;
+
+    color: var(--text-light);
+
+    font-size: 1.2rem;
+}
+
+
+.specialties-page .specialties-source-links {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+}
+
+
+.specialties-page .specialties-source-links a {
+    padding: 9px 14px;
+
+    background-color:
+        rgba(127, 199, 239, 0.08);
+
+    color: var(--light-blue);
+
+    font-size: 0.88rem;
+
+    text-decoration: none;
+
+    border:
+        1px solid rgba(127, 199, 239, 0.15);
+
+    border-radius: 8px;
+
+    transition:
+        background-color 0.2s ease;
+}
+
+
+.specialties-page .specialties-source-links a:hover {
+    background-color:
+        rgba(127, 199, 239, 0.15);
+}
+
+
+/* ---------- Responsive specialties layout ---------- */
+
+@media (max-width: 950px) {
+
+    .specialties-page .designation-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .specialties-page .specialties-hero {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 52px 36px;
+    }
+
+
+    .specialties-page .specialties-hero-visual {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .specialties-page .nursing-specialty-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .specialties-page .specialty-introduction {
+        padding: 34px 26px;
+    }
+
+
+    .specialties-page .specialties-quiz-preview {
+        padding: 34px 26px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+}
